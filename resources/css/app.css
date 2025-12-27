@@ -1,0 +1,27 @@
+/* Gen-Z soft glow (tetap clean) */
+.glow {
+  box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 25px 80px rgba(56,189,248,.12);
+}
+/* Floating + rotate (base life) */
+@keyframes floatLive {
+  0%   { transform: translateY(0) rotate(-1deg); }
+  50%  { transform: translateY(-26px) rotate(1deg); }
+  100% { transform: translateY(0) rotate(-1deg); }
+}
+.animate-float-live {
+  animation: floatLive 7s ease-in-out infinite;
+}
+
+/* Glow pulse */
+@keyframes glowPulse {
+  0%,100% { opacity: 0.4; transform: scale(1); }
+  50%     { opacity: 0.65; transform: scale(1.15); }
+}
+.animate-glow-pulse {
+  animation: glowPulse 6s ease-in-out infinite;
+}
+
+/* Perspective helper */
+.perspective {
+  perspective: 1200px;
+}
